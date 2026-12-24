@@ -1,0 +1,22 @@
+
+# Added before archive push
+.env
+.env.local
+.env.*.local
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+node_modules/
+build/
+.dart_tool/
+.next/
+.venv/
+venv/
+target/
+__pycache__/
+*.zip
+*.apk
+*.aab
+*.exe
